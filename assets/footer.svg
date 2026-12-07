@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+  <title id="t">A good conversation can be the start of something worth building</title>
+  <desc id="d">Closing banner with animated waves inviting visitors to get in touch with Tuan by email or LinkedIn.</desc>
+  <style>
+    .pulse{animation:pulse 7s ease-in-out infinite} .d2{animation-delay:-3.5s}
+    @keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+    .tw{animation:tw 4s ease-in-out infinite;opacity:.25}
+    @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+    .float{animation:float 6s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+    .w1{animation:wv 14s linear infinite} .w2{animation:wv 9s linear infinite reverse} .w3{animation:wv 20s linear infinite}
+    @keyframes wv{to{transform:translateX(-1200px)}}
+    .blink{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#130B30"/><stop offset=".55" stop-color="#07061A"/><stop offset="1" stop-color="#1C0F3A"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A855F7" stop-opacity=".7"/><stop offset=".5" stop-color="#A855F7" stop-opacity=".08"/><stop offset="1" stop-color="#EC4899" stop-opacity=".6"/>
+    </linearGradient>
+    <radialGradient id="glowA"><stop offset="0" stop-color="#7C3AED" stop-opacity="0.35"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0" stop-color="#EC4899" stop-opacity="0.2"/><stop offset="1" stop-color="#EC4899" stop-opacity="0"/></radialGradient>
+    <clipPath id="cardClip"><rect width="1200" height="250" rx="28"/></clipPath>
+  </defs>
+  <rect width="1200" height="250" rx="28" fill="url(#bg)"/>
+  <g clip-path="url(#cardClip)">
+    <circle class="pulse" cx="600" cy="25" r="384" fill="url(#glowA)"/>
+    <circle class="pulse d2" cx="600" cy="250" r="384" fill="url(#glowB)"/>
+  </g>
+  <defs>
+    <linearGradient id="wa" x1="0" x2="1"><stop offset="0" stop-color="#7C3AED"/><stop offset=".5" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <circle class="tw" style="animation-delay:-3.4s" cx="745" cy="106.4" r="0.8" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-3.6s" cx="925.6" cy="42.4" r="0.8" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-1.5s" cx="143.6" cy="71" r="1" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-1.6s" cx="130.3" cy="42.4" r="1" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-0.6s" cx="224.8" cy="122.8" r="1.6" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-0.5s" cx="950.6" cy="28" r="1.6" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-3.1s" cx="12.1" cy="123.3" r="1" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-1.2s" cx="1142.9" cy="31.6" r="1" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-0.7s" cx="1144.5" cy="80.1" r="1" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-1.2s" cx="1152.9" cy="35.6" r="1.6" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-1.1s" cx="436.2" cy="31.6" r="1" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-2.4s" cx="401.6" cy="116.3" r="0.8" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-3.3s" cx="845.1" cy="18.6" r="1.2" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-1.9s" cx="577.3" cy="51.1" r="1.6" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-3.8s" cx="217.8" cy="43.3" r="0.8" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-1.5s" cx="432" cy="62.6" r="1.6" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-2.8s" cx="692.7" cy="11.2" r="0.8" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-3.0s" cx="746" cy="134.1" r="0.8" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-2.0s" cx="1107" cy="132.5" r="1.2" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-0.4s" cx="1063.4" cy="42.6" r="1.6" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-0.1s" cx="893.1" cy="113.6" r="1.2" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-2.1s" cx="1126" cy="21.9" r="1.2" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-3.7s" cx="437.9" cy="29.3" r="1.2" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-1.2s" cx="653.3" cy="50.6" r="1.2" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-4.0s" cx="952.6" cy="91.5" r="1.2" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-0.1s" cx="200.6" cy="16.3" r="1.6" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-1.8s" cx="883.9" cy="54.7" r="1.2" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-3.2s" cx="507.7" cy="17.2" r="0.8" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-2.5s" cx="404.3" cy="36.9" r="1" fill="#fff"/>
+    <circle class="tw" style="animation-delay:-1.5s" cx="939.9" cy="23.9" r="1.6" fill="#fff"/>
+    <path class="w3" d="M0,250 L0,184.4 L20,185.4 L40,185.9 L60,186 L80,185.6 L100,184.9 L120,183.7 L140,182.3 L160,180.5 L180,178.5 L200,176.5 L220,174.4 L240,172.4 L260,170.5 L280,168.9 L300,167.6 L320,166.6 L340,166.1 L360,166 L380,166.4 L400,167.1 L420,168.3 L440,169.7 L460,171.5 L480,173.5 L500,175.5 L520,177.6 L540,179.6 L560,181.5 L580,183.1 L600,184.4 L620,185.4 L640,185.9 L660,186 L680,185.6 L700,184.9 L720,183.7 L740,182.3 L760,180.5 L780,178.5 L800,176.5 L820,174.4 L840,172.4 L860,170.5 L880,168.9 L900,167.6 L920,166.6 L940,166.1 L960,166 L980,166.4 L1000,167.1 L1020,168.3 L1040,169.7 L1060,171.5 L1080,173.5 L1100,175.5 L1120,177.6 L1140,179.6 L1160,181.5 L1180,183.1 L1200,184.4 L1220,185.4 L1240,185.9 L1260,186 L1280,185.6 L1300,184.9 L1320,183.7 L1340,182.3 L1360,180.5 L1380,178.5 L1400,176.5 L1420,174.4 L1440,172.4 L1460,170.5 L1480,168.9 L1500,167.6 L1520,166.6 L1540,166.1 L1560,166 L1580,166.4 L1600,167.1 L1620,168.3 L1640,169.7 L1660,171.5 L1680,173.5 L1700,175.5 L1720,177.6 L1740,179.6 L1760,181.5 L1780,183.1 L1800,184.4 L1820,185.4 L1840,185.9 L1860,186 L1880,185.6 L1900,184.9 L1920,183.7 L1940,182.3 L1960,180.5 L1980,178.5 L2000,176.5 L2020,174.4 L2040,172.4 L2060,170.5 L2080,168.9 L2100,167.6 L2120,166.6 L2140,166.1 L2160,166 L2180,166.4 L2200,167.1 L2220,168.3 L2240,169.7 L2260,171.5 L2280,173.5 L2300,175.5 L2320,177.6 L2340,179.6 L2360,181.5 L2380,183.1 L2400,184.4 L2400,250 Z" fill="url(#wa)" opacity=".18"/>
+    <path class="w2" d="M0,250 L0,202.9 L20,200.8 L40,197.9 L60,194.4 L80,190.6 L100,187 L120,183.9 L140,181.5 L160,180.2 L180,180.1 L200,181.1 L220,183.2 L240,186.1 L260,189.6 L280,193.4 L300,197 L320,200.1 L340,202.5 L360,203.8 L380,203.9 L400,202.9 L420,200.8 L440,197.9 L460,194.4 L480,190.6 L500,187 L520,183.9 L540,181.5 L560,180.2 L580,180.1 L600,181.1 L620,183.2 L640,186.1 L660,189.6 L680,193.4 L700,197 L720,200.1 L740,202.5 L760,203.8 L780,203.9 L800,202.9 L820,200.8 L840,197.9 L860,194.4 L880,190.6 L900,187 L920,183.9 L940,181.5 L960,180.2 L980,180.1 L1000,181.1 L1020,183.2 L1040,186.1 L1060,189.6 L1080,193.4 L1100,197 L1120,200.1 L1140,202.5 L1160,203.8 L1180,203.9 L1200,202.9 L1220,200.8 L1240,197.9 L1260,194.4 L1280,190.6 L1300,187 L1320,183.9 L1340,181.5 L1360,180.2 L1380,180.1 L1400,181.1 L1420,183.2 L1440,186.1 L1460,189.6 L1480,193.4 L1500,197 L1520,200.1 L1540,202.5 L1560,203.8 L1580,203.9 L1600,202.9 L1620,200.8 L1640,197.9 L1660,194.4 L1680,190.6 L1700,187 L1720,183.9 L1740,181.5 L1760,180.2 L1780,180.1 L1800,181.1 L1820,183.2 L1840,186.1 L1860,189.6 L1880,193.4 L1900,197 L1920,200.1 L1940,202.5 L1960,203.8 L1980,203.9 L2000,202.9 L2020,200.8 L2040,197.9 L2060,194.4 L2080,190.6 L2100,187 L2120,183.9 L2140,181.5 L2160,180.2 L2180,180.1 L2200,181.1 L2220,183.2 L2240,186.1 L2260,189.6 L2280,193.4 L2300,197 L2320,200.1 L2340,202.5 L2360,203.8 L2380,203.9 L2400,202.9 L2400,250 Z" fill="url(#wa)" opacity=".28"/>
+    <path class="w1" d="M0,250 L0,210 L20,211.9 L40,213.7 L60,215.3 L80,216.7 L100,217.8 L120,218.6 L140,219 L160,219 L180,218.6 L200,217.8 L220,216.7 L240,215.3 L260,213.7 L280,211.9 L300,210 L320,208.1 L340,206.3 L360,204.7 L380,203.3 L400,202.2 L420,201.4 L440,201 L460,201 L480,201.4 L500,202.2 L520,203.3 L540,204.7 L560,206.3 L580,208.1 L600,210 L620,211.9 L640,213.7 L660,215.3 L680,216.7 L700,217.8 L720,218.6 L740,219 L760,219 L780,218.6 L800,217.8 L820,216.7 L840,215.3 L860,213.7 L880,211.9 L900,210 L920,208.1 L940,206.3 L960,204.7 L980,203.3 L1000,202.2 L1020,201.4 L1040,201 L1060,201 L1080,201.4 L1100,202.2 L1120,203.3 L1140,204.7 L1160,206.3 L1180,208.1 L1200,210 L1220,211.9 L1240,213.7 L1260,215.3 L1280,216.7 L1300,217.8 L1320,218.6 L1340,219 L1360,219 L1380,218.6 L1400,217.8 L1420,216.7 L1440,215.3 L1460,213.7 L1480,211.9 L1500,210 L1520,208.1 L1540,206.3 L1560,204.7 L1580,203.3 L1600,202.2 L1620,201.4 L1640,201 L1660,201 L1680,201.4 L1700,202.2 L1720,203.3 L1740,204.7 L1760,206.3 L1780,208.1 L1800,210 L1820,211.9 L1840,213.7 L1860,215.3 L1880,216.7 L1900,217.8 L1920,218.6 L1940,219 L1960,219 L1980,218.6 L2000,217.8 L2020,216.7 L2040,215.3 L2060,213.7 L2080,211.9 L2100,210 L2120,208.1 L2140,206.3 L2160,204.7 L2180,203.3 L2200,202.2 L2220,201.4 L2240,201 L2260,201 L2280,201.4 L2300,202.2 L2320,203.3 L2340,204.7 L2360,206.3 L2380,208.1 L2400,210 L2400,250 Z" fill="url(#wa)" opacity=".55"/>
+  </g>
+  <text x="600" y="78" text-anchor="middle" font-size="27" font-weight="800" fill="#F5F3FF">A good conversation can be the start of something worth building.</text>
+  <text x="600" y="116" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#A5A3C9"><tspan fill="#22C55E">●</tspan> open to new opportunities  <tspan fill="#6B6894">·</tspan>  say hello<tspan class="blink" fill="#EC4899">_</tspan></text>
+  <text x="600" y="150" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#6B6894">self-awareness · curiosity · human connection</text>
+  <rect x=".75" y=".75" width="1198.5" height="248.5" rx="28" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+</svg>
